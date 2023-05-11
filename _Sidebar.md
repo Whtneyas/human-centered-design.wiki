@@ -4,4 +4,5 @@ CONTENT
 * [Test-2](https://github.com/Whtneyas/human-centered-design/wiki/Test-2)
 * [Test-3](https://github.com/Whtneyas/human-centered-design/wiki/Test-3)
 * [Exclusive Design principles](https://github.com/Whtneyas/human-centered-design/wiki/Exclusive-design-principles)
+* [Conclusion](https://github.com/Whtneyas/human-centered-design/wiki/Conclusion)
 
